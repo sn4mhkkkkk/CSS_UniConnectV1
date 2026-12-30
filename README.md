@@ -349,7 +349,7 @@ pg_dump -h 127.0.0.1 -p 5432 -U uniconnect_lab -d uniconnect -Fc -f ~/uniconnect
 
 **Module:** Computer Systems Security (CSS)
 
-**Class:** General CSS (112026 - SNQ)
+**Class:** Computer Systems Security (CT013-3-3-CSS)
 
 **Application:** UniConnect v1.0
 
