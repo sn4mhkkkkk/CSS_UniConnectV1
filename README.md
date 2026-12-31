@@ -79,7 +79,7 @@ sudo apt install git python3 python3-pip python3-venv postgresql unzip
 
 ```bash
 cd ~
-git clone https://github.com/snvmhkkkk/CSS_UniConnectV1.git UniConnect
+git clone https://github.com/sn4mhkkkkk/CSS_UniConnectV1.git UniConnect
 cd UniConnect
 ls -la
 ```
